@@ -1,0 +1,15 @@
+surum=1
+cpu_mantiksal=8
+calisma_saniye=90061
+cpu_toplam_tick=1000
+cpu_bosta_tick=190
+ram_toplam_kib=8388608
+ram_kullanilabilir_kib=2097152
+swap_toplam_kib=0
+swap_bos_kib=0
+disk_blok_bayt=4096
+disk_toplam_blok=100000000
+disk_bos_blok=30000000
+disk_kullanici_bos_blok=20000000
+inode_toplam=1000000
+inode_bos=610000
